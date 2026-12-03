@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.cassebriques",
   "repo": "NDesumeur/neodex-plugin-casse-briques",
-  "version": "1.4.0",
-  "sha256": "5fb9689559b9a9c0747875337a5b071722b6863ccdbedabefb1ba773d044e463",
-  "approvedAt": "2026-11-25T17:16:40.878Z",
+  "version": "1.4.1",
+  "sha256": "f70bad57bf5352840da620e52c187a5908640cfdc2eef7d19371ec79d7d40bfe",
+  "approvedAt": "2026-12-03T13:21:54.017Z",
   "neobase": ">=4.0.0",
-  "signature": "v+pLJ3boRzBf0d8NlXAsu44UPQJFVvEbyqoXKWr7tf1D5PRFnMJbb2ZDBqr6QJAJFq0AxSQFMqVg8eiOTtplBw=="
+  "signature": "gGu/3g/hUt/lRSkvBGcutjBUGxeK0/cZrtR61ePcjWSxhO/DYN+tb4RkMWZI6FOC5a8uMUej7Y8Bevan7l7YBg=="
 }
